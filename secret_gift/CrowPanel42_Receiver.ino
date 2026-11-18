@@ -43,8 +43,8 @@
 #include <string.h>
 
 // ---------------- Wi-Fi and MQTT ----------------
-const char* WIFI_SSID     = "YOUR_WIFI_SSID";
-const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
+const char* WIFI_SSID     = "Marriage Suite";
+const char* WIFI_PASSWORD = "coffeeiskey";
 
 const char* MQTT_HOST = "broker.emqx.io";
 const uint16_t MQTT_PORT = 1883;
