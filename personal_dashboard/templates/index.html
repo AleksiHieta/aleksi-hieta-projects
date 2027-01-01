@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Dashboard</title>
+    <style>
+        body { font-family: sans-serif; background: #121212; color: #eee; padding: 2rem; }
+        .card { background: #1e1e1e; padding: 1rem; margin: 0.5rem 0; border-radius: 8px; }
+        a { color: #4da6ff; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>My Dashboard</h1>
+    {% for link in links %}
+        <div class="card"><a href="{{ link.url }}">{{ link.name }}</a></div>
+    {% endfor %}
+</body>
+</html>
